@@ -1,4 +1,4 @@
-# Dead Code Confidence Checker
+# Dead Code Confidence Checker Using Static Analysis and Machine Learning
 
 ## Overview
 
