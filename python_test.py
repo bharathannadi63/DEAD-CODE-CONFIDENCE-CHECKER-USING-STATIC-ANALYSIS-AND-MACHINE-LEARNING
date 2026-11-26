@@ -7,6 +7,7 @@
 import os
 import json
 import hashlib
+import tempfile
 from typing import List, Optional, Dict
 
 
@@ -181,7 +182,7 @@ def mask_email(email: str) -> str:
 # ──────────────────────────────────────────────────────────────
 
 def main():
-    manager = UserManager("/tmp/test_users.json")
+    manager = UserManager(os.path.join(tempfile.gettempdir(), "test_users.json"))
 
     # Create some users
     uid1 = manager.create_user("Alice Johnson", "alice@example.com")
