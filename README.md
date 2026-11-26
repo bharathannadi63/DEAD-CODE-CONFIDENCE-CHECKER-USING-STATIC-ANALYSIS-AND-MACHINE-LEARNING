@@ -1,4 +1,6 @@
-# MP Phase 2: Dead Code Confidence Checker
+# DEAD-CODE-CONFIDENCE-CHECKER-USING-STATIC-ANALYSIS-AND-MACHINE-LEARNING
+
+## MP Phase 2: Dead Code Confidence Checker
 
 Dead Code Confidence Checker (DCC) is a VS Code extension project for identifying potentially unused code with machine learning, explainable reasoning, and persistent analysis history. This repository also includes the supporting Python analyzer, SQLite storage layer, ML assets, and a small ETL-style test project used to exercise the analyzer against realistic code smells and dead-code scenarios.
 
